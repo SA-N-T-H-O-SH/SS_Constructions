@@ -1,4 +1,4 @@
-import type { Metadata } from "next"
+import type { Metadata, Viewport } from "next"
 import { Inter, Playfair_Display } from "next/font/google"
 import "./globals.css"
 import { ThemeProvider } from "@/components/providers/ThemeProvider"
@@ -10,7 +10,7 @@ import { AnimatedCursor } from "@/components/ui/AnimatedCursor"
 import { ScrollProgressBar } from "@/components/ui/ScrollProgressBar"
 import { BackToTop } from "@/components/ui/BackToTop"
 import { FloatingContact } from "@/components/ui/FloatingContact"
-import { MouseTrail } from "@/components/ui/MouseTrail"
+import { MotionProvider } from "@/components/providers/MotionProvider"
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" })
 const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair" })
@@ -36,11 +36,21 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 }
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#FFFFFF" },
+    { media: "(prefers-color-scheme: dark)", color: "#111111" },
+  ],
+}
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${inter.variable} ${playfair.variable}`} suppressHydrationWarning>
       <body className="font-sans bg-surface dark:bg-surface-dark text-primary dark:text-white transition-colors">
         <ThemeProvider>
+          <MotionProvider>
           <LenisProvider>
             <Preloader />
             <ScrollProgressBar />
@@ -50,8 +60,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <BackToTop />
             <FloatingContact />
             <AnimatedCursor />
-            <MouseTrail />
           </LenisProvider>
+          </MotionProvider>
         </ThemeProvider>
       </body>
     </html>

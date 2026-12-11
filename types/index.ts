@@ -20,7 +20,6 @@ export interface Service {
   icon: string; // React Icons component name
   title: string;
   description: string;
-  image: string;
 }
 
 export interface Testimonial {

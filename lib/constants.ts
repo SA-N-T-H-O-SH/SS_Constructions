@@ -10,13 +10,11 @@ export const projects: Project[] = [
     images: [
       '/projects/karunakaran/IMG_20260617_185136.jpg',
       '/projects/karunakaran/IMG_20260617_185614.jpg',
-      '/projects/karunakaran/IMG_20260617_185148.jpg',
       '/projects/karunakaran/IMG_20260617_185444.jpg',
       '/projects/karunakaran/IMG_20260617_185502.jpg',
       '/projects/karunakaran/IMG_20260617_185522.jpg',
       '/projects/karunakaran/IMG_20260617_185625.jpg',
       '/projects/karunakaran/IMG_20260617_171239.jpg',
-      '/projects/karunakaran/IMG_20260617_185151.jpg',
     ],
     description: 'A modern luxury duplex villa featuring custom geometric elevation stone cladding, cantilevered balcony design, premium interior finishes, double-height atrium, and integrated landscape wall washing lighting.',
     year: 2026,
@@ -73,25 +71,21 @@ export const services: Service[] = [
     icon: 'FiHome',
     title: 'Architectural Design',
     description: 'Concept to completion with innovative vision, customized for luxury residences and commercial spaces.',
-    image: '/projects/karunakaran/IMG_20260617_185136.jpg',
   },
   {
     icon: 'FiLayers',
     title: 'Interior Design & Fitting',
     description: 'Luxurious, ergonomic interior spaces tailored to client aesthetics and functional lifestyle requirements.',
-    image: '/projects/karunakaran/IMG_20260617_185444.jpg',
   },
   {
     icon: 'FiCompass',
     title: 'Turnkey Construction',
     description: 'Full-spectrum structural engineering, project management, and quality construction execution.',
-    image: '/projects/karunakaran/IMG_20260617_171239.jpg',
   },
   {
     icon: 'FiPenTool',
     title: 'Landscape & Elevation',
     description: 'Harmonizing elevation architecture with outdoor lighting, green terraces, and perimeter entry design.',
-    image: '/projects/karunakaran/IMG_20260617_185614.jpg',
   },
 ];
 

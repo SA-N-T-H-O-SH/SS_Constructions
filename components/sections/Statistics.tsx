@@ -7,7 +7,7 @@ import { stats } from "@/lib/constants"
 export function Statistics() {
   const [ref, inView] = useInView(0.2)
   return (
-    <section className="py-32 px-6 bg-accent text-white">
+    <section className="py-20 md:py-32 px-5 md:px-6 bg-accent text-white">
       <div ref={ref} className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
         {stats.map((stat) => (
           <motion.div

@@ -1,6 +1,5 @@
 "use client"
-import { motion } from "framer-motion"
-import { useInView } from "@/hooks/useInView"
+import { RevealHeading } from "@/components/ui/RevealHeading"
 import {
   Accordion,
   AccordionItem,
@@ -10,17 +9,10 @@ import {
 import { faqItems } from "@/lib/constants"
 
 export function FAQ() {
-  const [ref, inView] = useInView(0.1)
   return (
-    <section className="py-32 px-6 bg-white dark:bg-primary">
-      <div ref={ref} className="max-w-3xl mx-auto">
-        <motion.h2
-          initial={{ opacity: 0, y: 40 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
-          className="text-5xl md:text-7xl font-display font-bold mb-16 text-center"
-        >
-          FAQ
-        </motion.h2>
+    <section className="py-20 md:py-32 px-5 md:px-6 bg-white dark:bg-primary">
+      <div className="max-w-3xl mx-auto">
+        <RevealHeading className="text-4xl sm:text-5xl md:text-7xl font-display font-bold mb-10 md:mb-16 text-center">FAQ</RevealHeading>
         <Accordion type="single" collapsible>
           {faqItems.map((item, idx) => (
             <AccordionItem key={idx} value={`item-${idx}`}>

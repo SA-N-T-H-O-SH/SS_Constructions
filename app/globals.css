@@ -30,7 +30,17 @@ body {
   to { height: 0; }
 }
 
-/* Hide default mouse cursor so only custom circular cursor is active */
-html, body, a, button, select, input, textarea, [role="button"], iframe {
-  cursor: none !important;
+/* Hide default mouse cursor so only custom circular cursor is active.
+   Only on devices with a real mouse: touch devices have no custom cursor. */
+@media (pointer: fine) {
+  html, body, a, button, select, input, textarea, [role="button"], iframe {
+    cursor: none !important;
+  }
+}
+/* Elements that slide in sideways (About text, Contact form) start partly off-screen.
+   Clip that overshoot so phones never get a wider-than-screen layout.
+   `clip` (unlike `hidden`) doesn't create a scroll container, so sticky/pinned sections keep working. */
+html,
+body {
+  overflow-x: clip;
 }

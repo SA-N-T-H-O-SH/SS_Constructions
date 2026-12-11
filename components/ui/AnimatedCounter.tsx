@@ -33,7 +33,7 @@ export function AnimatedCounter({ end, duration = 2, suffix = "" }: AnimatedCoun
   }, [inView, end, duration])
 
   return (
-    <div ref={ref} className="text-5xl md:text-7xl font-display font-bold">
+    <div ref={ref} className="text-4xl sm:text-5xl md:text-7xl font-display font-bold">
       {count}{suffix}
     </div>
   )

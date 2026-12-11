@@ -1,4 +1,5 @@
 "use client"
+import { RevealHeading } from "@/components/ui/RevealHeading"
 import { Swiper, SwiperSlide } from "swiper/react"
 import { Autoplay, Pagination } from "swiper/modules"
 import "swiper/css"
@@ -7,21 +8,12 @@ import { testimonials } from "@/lib/constants"
 import { Card } from "@/components/ui/Card"
 import { Star } from "lucide-react"
 import Image from "next/image"
-import { motion } from "framer-motion"
-import { useInView } from "@/hooks/useInView"
 
 export function Testimonials() {
-  const [ref, inView] = useInView(0.1)
   return (
-    <section className="py-32 px-6 bg-gray-50 dark:bg-gray-900">
-      <div ref={ref} className="max-w-7xl mx-auto">
-        <motion.h2
-          initial={{ opacity: 0, y: 40 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
-          className="text-5xl md:text-7xl font-display font-bold mb-16 text-center"
-        >
-          Client Voices
-        </motion.h2>
+    <section className="py-20 md:py-32 px-5 md:px-6 bg-gray-50 dark:bg-gray-900">
+      <div className="max-w-7xl mx-auto">
+        <RevealHeading className="text-4xl sm:text-5xl md:text-7xl font-display font-bold mb-10 md:mb-16 text-center">Client Voices</RevealHeading>
         <Swiper
           modules={[Autoplay, Pagination]}
           spaceBetween={30}

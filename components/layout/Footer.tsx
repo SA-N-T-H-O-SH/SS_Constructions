@@ -5,8 +5,8 @@ import { Button } from "@/components/ui/Button"
 
 export function Footer() {
   return (
-    <footer className="bg-primary text-white dark:bg-gray-950 pt-24 pb-8">
-      <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+    <footer className="bg-primary text-white dark:bg-gray-950 pt-16 md:pt-24 pb-24 md:pb-8">
+      <div className="max-w-7xl mx-auto px-5 md:px-6 grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-12 mb-12 md:mb-16">
         <div>
           <div className="flex items-center gap-3 mb-4">
             <Image
@@ -73,7 +73,7 @@ export function Footer() {
           </div>
         </div>
       </div>
-      <div className="border-t border-white/10 pt-8 text-center text-gray-500 text-sm">
+      <div className="border-t border-white/10 pt-8 px-5 text-center text-gray-500 text-sm">
         © {new Date().getFullYear()} SS CONSTRUCTIONS & ARCHITECTS. All rights reserved.
       </div>
     </footer>

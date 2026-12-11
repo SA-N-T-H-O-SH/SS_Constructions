@@ -25,15 +25,15 @@ export function Contact() {
   const onSubmit = (data: FormData) => console.log(data)
 
   return (
-    <section id="contact" className="py-32 px-6 bg-gray-50 dark:bg-gray-900">
-      <div ref={ref} className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
+    <section id="contact" className="py-20 md:py-32 px-5 md:px-6 bg-gray-50 dark:bg-gray-900">
+      <div ref={ref} className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
         <motion.div
           initial={{ opacity: 0, x: -40 }}
           animate={inView ? { opacity: 1, x: 0 } : {}}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-5xl md:text-7xl font-display font-bold mb-8">Let&apos;s Talk</h2>
-          <p className="text-lg text-muted mb-10">
+          <h2 className="text-4xl sm:text-5xl md:text-7xl font-display font-bold mb-8">Let&apos;s Talk</h2>
+          <p className="text-base md:text-lg text-muted mb-8 md:mb-10">
             Have a project in mind? We&apos;d love to hear from you. Send us a message
             and we&apos;ll respond as soon as possible.
           </p>
@@ -65,7 +65,7 @@ export function Contact() {
             </div>
           </div>
           {/* Google Map placeholder */}
-          <div className="mt-10 h-64 rounded-3xl overflow-hidden shadow-md">
+          <div className="mt-8 md:mt-10 h-56 md:h-64 rounded-3xl overflow-hidden shadow-md">
             <iframe
               src="https://maps.google.com/maps?q=SS%20Constructions%20K.Manohar,%20Thaiyur&t=&z=15&ie=UTF8&iwloc=&output=embed"
               width="100%"
@@ -73,6 +73,7 @@ export function Contact() {
               style={{ border: 0 }}
               allowFullScreen
               loading="lazy"
+              title="SS Constructions office location on Google Maps"
             />
           </div>
         </motion.div>
@@ -87,6 +88,7 @@ export function Contact() {
           <div>
             <input
               {...register("name")}
+              autoComplete="name"
               placeholder="Your Name"
               className="w-full px-6 py-4 rounded-full bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 outline-none focus:ring-2 focus:ring-accent"
             />
@@ -95,6 +97,9 @@ export function Contact() {
           <div>
             <input
               {...register("email")}
+              type="email"
+              inputMode="email"
+              autoComplete="email"
               placeholder="Email Address"
               className="w-full px-6 py-4 rounded-full bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 outline-none focus:ring-2 focus:ring-accent"
             />
@@ -103,6 +108,9 @@ export function Contact() {
           <div>
             <input
               {...register("phone")}
+              type="tel"
+              inputMode="tel"
+              autoComplete="tel"
               placeholder="Phone Number"
               className="w-full px-6 py-4 rounded-full bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 outline-none focus:ring-2 focus:ring-accent"
             />

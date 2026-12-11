@@ -51,8 +51,13 @@ const config: Config = {
       animation: {
         'marquee': 'marquee 30s linear infinite',
         'marquee2': 'marquee2 30s linear infinite',
+        'pulse-slow': 'pulse-slow 20s ease-in-out infinite alternate',
       },
       keyframes: {
+        'pulse-slow': {
+          '0%': { transform: 'scale(1.05)' },
+          '100%': { transform: 'scale(1.15)' },
+        },
         marquee: {
           '0%': { transform: 'translateX(0%)' },
           '100%': { transform: 'translateX(-100%)' },
